@@ -1,0 +1,26 @@
+：Android CI
+
+:
+:
+: [ "master" 
+:
+: [ "master" ]
+
+:
+:
+
+    : ubuntu-latest
+
+    步骤:
+    - uses: actions/checkout@v4
+    - 名称: 设置 JDK 11
+      使用: actions/setup-java@v4
+      使用:
+        Java 版本: '11'
+        发行版: 'temurin'
+: gradle
+
+    - 名称: 为 gradlew 赋予执行权限
+： chmod +x gradlew
+名称: 使用 Gradle 构建
+： ./gradlew build
